@@ -87,6 +87,6 @@ lerobot-train --dataset.repo_id=franc/ramie_klocek --dataset.root=lerobot_dane -
 
 ![Robot arm photo](arm_photo.jpg)
 
-In most trials the arm picks up the block on its own and drops it into the container.
+In almost all (~90%) trials the arm picks up the block on its own and drops it into the container.
 
 A demo video is included in [`arm_demo.mp4`](arm_demo.mp4).
