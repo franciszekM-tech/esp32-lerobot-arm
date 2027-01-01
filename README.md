@@ -2,6 +2,8 @@
 
 A 3D-printed 5-servo robot arm controlled by an ESP32 that learned to pick up a block and drop it into a container on its own. I teleoperated the arm with two joysticks to record ~160 demonstrations, then trained an ACT policy with Hugging Face LeRobot locally on my GPU. The trained policy drives the arm from a top-down webcam image.
 
+![Robot arm photo](arm_photo.jpg)
+
 ## Features
 
 - **Joystick teleoperation** — two analog joysticks move the base, shoulder, elbow and wrist; the joystick buttons close and open the gripper.
@@ -84,8 +86,6 @@ lerobot-train --dataset.repo_id=franc/ramie_klocek --dataset.root=lerobot_dane -
 7. Run it on the arm: `python uruchom_160ep.py` — **A** autonomous mode, **M** back to joysticks, **R** home pose, **Q** quit.
 
 ## Demo
-
-![Robot arm photo](arm_photo.jpg)
 
 In almost all (~90%) trials the arm picks up the block on its own and drops it into the container.
 
